@@ -1,4 +1,4 @@
-1.6
-Kiểu 3 không còn bị đè chữ, chỉ còn icon đồng hồ hoặc tai nghe.
-Now Bar ghi đủ pin hai bên tai nghe.
-Cập nhật ngay trong app.
+1.7
+Đồng hồ đang sạc thì Now Bar ghi “Đang sạc 64%” ở dòng dưới, tên không bị cắt nữa.
+Có bản mới là app thấy ngay, không phải đợi.
+Nút Cập nhật có ở cả đầu trang và cuối trang.
