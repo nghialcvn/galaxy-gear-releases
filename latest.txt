@@ -1,4 +1,4 @@
-1.7
-Đồng hồ đang sạc thì Now Bar ghi “Đang sạc 64%” ở dòng dưới, tên không bị cắt nữa.
-Có bản mới là app thấy ngay, không phải đợi.
-Nút Cập nhật có ở cả đầu trang và cuối trang.
+1.8
+App chia thành 3 tab: Trang chủ, Cài đặt, Hỗ trợ.
+Trang chủ gọn trong một màn hình, có pin của từng thiết bị.
+Việc nào làm xong rồi thì tự ẩn đi.
