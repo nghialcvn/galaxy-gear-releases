@@ -1,0 +1,4 @@
+1.6
+Kiểu 3 không còn bị đè chữ, chỉ còn icon đồng hồ hoặc tai nghe.
+Now Bar ghi đủ pin hai bên tai nghe.
+Cập nhật ngay trong app.
